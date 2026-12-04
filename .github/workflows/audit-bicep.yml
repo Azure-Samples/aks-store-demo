@@ -35,7 +35,7 @@ jobs:
           PSRULE_AZURE_BICEP_PATH: "/usr/local/bin/bicep"
 
       - name: Upload alerts to Security tab
-        uses: github/codeql-action/upload-sarif@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee # v4.39.0
+        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         if: github.repository_owner == 'Azure-Samples'
         with:
           sarif_file: infra/bicep/reports/ps-rule-results.sarif
